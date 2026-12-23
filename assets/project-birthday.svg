@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Abstract warm charcoal and sand-bronze illustration for the Animated Birthday Website project">
+  <rect width="640" height="400" fill="#121110"/>
+  <rect x="28" y="28" width="584" height="344" rx="12" fill="#191715" stroke="#f2ece4" stroke-opacity="0.1" stroke-width="1"/>
+  <rect x="92" y="84" width="456" height="232" rx="10" fill="#121110" stroke="#c99b66" stroke-opacity="0.38" stroke-width="1.2"/>
+  <line x1="92" y1="120" x2="548" y2="120" stroke="#f2ece4" stroke-opacity="0.09" stroke-width="1"/>
+  <circle cx="116" cy="102" r="4" fill="#c99b66"/>
+  <circle cx="132" cy="102" r="4" fill="#f2ece4" fill-opacity="0.35"/>
+  <circle cx="148" cy="102" r="4" fill="#f2ece4" fill-opacity="0.2"/>
+  <text x="172" y="106" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#a89f94" letter-spacing="1.4">BIRTHDAY-PAGE · PREVIEW</text>
+  <rect x="196" y="152" width="248" height="128" rx="6" fill="#191715" stroke="#f2ece4" stroke-opacity="0.72" stroke-width="1.2"/>
+  <polyline points="196,152 320,224 444,152" fill="none" stroke="#c99b66" stroke-width="1.6"/>
+  <line x1="196" y1="280" x2="282" y2="202" stroke="#f2ece4" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="444" y1="280" x2="358" y2="202" stroke="#f2ece4" stroke-opacity="0.15" stroke-width="1"/>
+  <circle cx="320" cy="224" r="9" fill="#c99b66"/>
+  <line x1="138" y1="168" x2="154" y2="156" stroke="#c99b66" stroke-width="2"/>
+  <line x1="156" y1="234" x2="170" y2="240" stroke="#f2ece4" stroke-opacity="0.7" stroke-width="1.5"/>
+  <line x1="478" y1="164" x2="496" y2="158" stroke="#f2ece4" stroke-opacity="0.7" stroke-width="1.5"/>
+  <line x1="474" y1="238" x2="492" y2="248" stroke="#c99b66" stroke-width="2"/>
+  <rect x="128" y="206" width="5" height="5" fill="#c99b66"/>
+  <rect x="498" y="202" width="5" height="5" fill="#c99b66"/>
+  <text x="52" y="346" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#a89f94" letter-spacing="1.2">ABSTRACT PREVIEW · NO SCREENSHOT ADDED YET</text>
+</svg>
