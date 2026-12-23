@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-src 'none'; worker-src 'none'; child-src 'none'; media-src 'none'; object-src 'none'"
+  >
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#121110">
+  <meta name="description" content="Portfolio of Ujjwal Ghimire — 19-year-old second-year BCA student at Jana Bhawana Campus, Tribhuvan University, focusing on UI/UX & Graphics Design and learning Networking.">
+  <title>Ujjwal Ghimire | Portfolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+    referrerpolicy="no-referrer"
+  >
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/theme-init.js"></script>
+  <script src="./assets/js/data.js" defer></script>
+  <script src="./assets/js/pages.js" defer></script>
+  <script src="./assets/js/contact.js" defer></script>
+  <script src="./assets/js/script.js" defer></script>
+  <script src="./assets/js/ascii-portrait.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===================== STICKY NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Ujjwal Ghimire Home">
+        Ujjwal<span class="accent-dot">.</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#focus" class="nav-link">Focus</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Switch to light mode"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <!-- ===================== 1. HERO SECTION ===================== -->
+    <section id="hero" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="warm-wash wash-1"></div>
+        <div class="warm-wash wash-2"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="hero-eyebrow hero-enter enter-d0">Hello, I'm</p>
+          <h1 class="hero-title hero-enter enter-d1">Ujjwal Ghimire</h1>
+
+          <p class="hero-role hero-enter enter-d2">
+            <span id="typing-text" class="typing-text" aria-live="polite">BCA Student</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-summary hero-enter enter-d3">
+            19-year-old second-year BCA student at Jana Bhawana Campus, Tribhuvan University,
+            working on clean UI/UX &amp; graphics design and learning computer networking.
+          </p>
+
+          <div class="hero-actions hero-enter enter-d4">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-ascii hero-enter enter-d2">
+          <div class="ascii-frame">
+            <canvas
+              class="ascii-canvas"
+              data-ascii-canvas
+              data-src="./assets/profile.jpeg"
+              role="img"
+              aria-label="Monochrome full upper-body animated ASCII portrait of Ujjwal Ghimire created from his profile photograph."
+            ></canvas>
+            <noscript>
+              <div class="ascii-fallback">Enable JavaScript to render the ASCII portrait.</div>
+            </noscript>
+            <div class="ascii-fallback" data-ascii-fallback hidden>Loading portrait…</div>
+          </div>
+        </figure>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ===================== 2. ABOUT SECTION ===================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-text reveal">
+            <p>
+              I'm Ujjwal Ghimire, a 19-year-old second-year Bachelor of Computer
+              Applications (BCA) student focusing on UI/UX &amp; graphics design.
+            </p>
+            <p>
+              Alongside designing clean layouts and building small Python pieces, I am
+              currently learning computer networking fundamentals.
+            </p>
+            <div class="about-cv-slot" data-cv-slot hidden></div>
+          </div>
+
+          <div class="education-card glass-card spotlight-card reveal" data-delay="120">
+            <div class="edu-badge">Education</div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="edu-meta">2nd Year &bull; Jana Bhawana Campus, Tribhuvan University</p>
+            <p class="edu-location">Nepal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. FOCUS SECTION ===================== -->
+    <section id="focus" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Focus</span>
+          <h2 class="section-title">What I Focus On</h2>
+          <p class="section-subtitle">
+            My current creative discipline and technical learning path.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card glass-card spotlight-card reveal" data-delay="0">
+            <div class="focus-card-top">
+              <div class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <span class="status-pill">Primary Craft</span>
+            </div>
+
+            <h3>UI/UX &amp; Graphics Designer</h3>
+            <p>
+              Designing clean interfaces, responsive layouts, posters, brand visuals,
+              and graphics focused on clarity, typography, and visual balance.
+            </p>
+
+            <ul class="tag-list" aria-label="Design areas">
+              <li>UI/UX Design</li>
+              <li>Graphics Design</li>
+              <li>Visual Hierarchy</li>
+              <li>Layout &amp; Branding</li>
+            </ul>
+          </article>
+
+          <article class="focus-card glass-card spotlight-card reveal" data-delay="120">
+            <div class="focus-card-top">
+              <div class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="6" height="6" rx="1"></rect>
+                  <rect x="16" y="3" width="6" height="6" rx="1"></rect>
+                  <rect x="9" y="15" width="6" height="6" rx="1"></rect>
+                  <path d="M5 9v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"></path>
+                  <path d="M12 12v3"></path>
+                </svg>
+              </div>
+              <span class="status-pill status-learning">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                In Learning Phase
+              </span>
+            </div>
+
+            <h3>Networking</h3>
+            <p>
+              Studying how modern networks connect and communicate — covering core
+              networking concepts, protocols, practical labs, and foundational Python
+              practice alongside my coursework.
+            </p>
+
+            <ul class="tag-list" aria-label="Networking learning areas">
+              <li>Network Fundamentals</li>
+              <li>Protocols &amp; Routing</li>
+              <li>Python</li>
+              <li>Learning Phase</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PROJECTS SECTION ===================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Projects</span>
+          <h2 class="section-title">Selected Work</h2>
+          <p class="section-subtitle">
+            Two projects I have worked on so far. Live links and screenshots appear automatically once added in <code>assets/js/data.js</code>.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card spotlight-card reveal" data-delay="0" data-project-id="animated-birthday-website">
+            <div class="project-image" data-project-media>
+              <img src="./assets/project-birthday.svg" width="640" height="400" alt="Abstract preview for the Animated Birthday Website project.">
+            </div>
+            <div class="project-body">
+              <h3>Animated Birthday Website</h3>
+              <p>
+                An animated birthday website built for the web with interactive motion and warm visual layout.
+              </p>
+              <ul class="tag-list" aria-label="Project tags">
+                <li>Web &amp; UI/UX</li>
+                <li>Animation</li>
+              </ul>
+              <p class="project-status" data-project-status>Links and screenshot not added yet.</p>
+              <div class="project-links" data-project-actions hidden></div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card spotlight-card reveal" data-delay="120" data-project-id="python-typographic-flower-art">
+            <div class="project-image" data-project-media>
+              <img src="./assets/project-flower.svg" width="640" height="400" alt="Abstract monospace flower motif for the Python Typographic Flower Art project.">
+            </div>
+            <div class="project-body">
+              <h3>Python Typographic Flower Art</h3>
+              <p>
+                A Python piece that draws flower art using arranged text characters.
+              </p>
+              <ul class="tag-list" aria-label="Project tags">
+                <li>Python</li>
+                <li>Typography</li>
+              </ul>
+              <p class="project-status" data-project-status>Repository link and screenshot not added yet.</p>
+              <div class="project-links" data-project-actions hidden></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. JOURNEY TIMELINE ===================== -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Journey</span>
+          <h2 class="section-title">Education &amp; Focus</h2>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card spotlight-card">
+              <span class="timeline-date">Present &bull; 2nd Year</span>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="timeline-org">Jana Bhawana Campus, Tribhuvan University</p>
+              <p>
+                Pursuing my undergraduate degree while building my craft in UI/UX and
+                graphics design and learning computer networking fundamentals.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" data-delay="120">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card spotlight-card">
+              <span class="timeline-date">Primary Craft</span>
+              <h3>UI/UX &amp; Graphics Design</h3>
+              <p class="timeline-org">Independent Practice</p>
+              <p>
+                Focused on layout, visual hierarchy, typography, and building clean
+                interfaces for the web.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" data-delay="240">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card glass-card spotlight-card">
+              <span class="timeline-date">In Learning Phase</span>
+              <h3>Networking &amp; Python</h3>
+              <p class="timeline-org">Coursework &amp; Self-Study</p>
+              <p>
+                Learning networking fundamentals and practicing Python through small
+                scripts and typographic art.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. CONTACT SECTION ===================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box glass-card spotlight-card reveal">
+          <span class="section-tag">05 / Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="contact-text">
+            Open to UI/UX &amp; graphics design collaborations, student projects, and
+            learning opportunities.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-form-panel">
+              <p class="form-notice" data-contact-unconfigured>
+                Sending is paused until a Web3Forms key or Formspree URL is added in <code>assets/js/data.js</code> (and allowed in <code>connect-src</code>). Submitting will not fake success.
+              </p>
+
+              <form class="contact-form" data-contact-form novalidate>
+                <div class="field">
+                  <label class="field-label" for="contact-name">Name</label>
+                  <input class="field-input" id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="contact-name-error">
+                  <p class="field-error" id="contact-name-error" role="alert" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="contact-email">Email</label>
+                  <input class="field-input" id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="contact-email-error">
+                  <p class="field-error" id="contact-email-error" role="alert" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="contact-message">Message</label>
+                  <textarea class="field-textarea" id="contact-message" name="message" maxlength="5000" required aria-describedby="contact-message-error"></textarea>
+                  <p class="field-error" id="contact-message-error" role="alert" hidden></p>
+                </div>
+
+                <div class="hp-field" aria-hidden="true">
+                  <label for="contact-botcheck">Leave this field empty</label>
+                  <input id="contact-botcheck" name="botcheck" type="text" tabindex="-1" autocomplete="off">
+                </div>
+
+                <button class="btn btn-primary" type="submit" data-contact-submit disabled>Not connected yet</button>
+                <p class="form-status" data-contact-status role="status" aria-live="polite" hidden></p>
+              </form>
+            </div>
+
+            <div class="contact-links-panel">
+              <ul class="detail-list" data-profile-links hidden></ul>
+              <p class="contact-empty" data-links-empty>
+                Email, GitHub, LinkedIn, and CV links are not added yet. Add them in <code>assets/js/data.js</code> and they will appear here automatically.
+              </p>
+              <p class="contact-meta">Jana Bhawana Campus, Tribhuvan University · Nepal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Ujjwal Ghimire. All rights reserved.</p>
+      <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
